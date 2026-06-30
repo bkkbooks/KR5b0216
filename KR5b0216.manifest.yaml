@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0216/v1
+canonical_location: https://kanripo.org/bkk/KR5b0216/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 黃籙齋十洲三島拔度儀
+  identifiers:
+    alt_id:
+    - DZ0513
+  date: '2015-08-29 00:14:21.409261'
+  source:
+    repository: kanripo
+    path: KR5b0216
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0216_000.yaml, hash: 'sha256:bc83dd56f444d3d6a4e0efd4da41e846d73851fec4687e4e328791d7f8b02408'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0216_000.markers.yaml, hash: 'sha256:bb81104e4cbbb14b600491c801a485e61c965707d30b8f822973acacc0bccde1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0216_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 3259
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d34b98d2766e588ab072f7dff216ce369551cfa30fdd9a666951242cf3e0ad82
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
